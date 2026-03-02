@@ -1,0 +1,516 @@
+.cards {
+  background-color: #ffebeb;
+  width: 1, 600px;
+  height: 819px;
+}
+
+.card img {
+  margin-left: 100px;
+  margin-top: 40px;
+}
+.card a {
+  text-decoration: none;
+  color: #5a5a5a;
+  margin-left: 200px;
+}
+.card button {
+  width: 128px;
+  height: 49px;
+  top: 16px;
+  margin-left: 70px;
+  border-radius: 50px;
+  gap: 10px;
+  background-color: #d92520;
+  color: white;
+  border: none;
+}
+.card-2 img {
+  width: 847;
+  height: 644.76px;
+  top: 175px;
+  margin-left: 800px;
+}
+.carts {
+  width: 100px;
+  height: 21px;
+  margin-top: -500px;
+  margin-left: 210px;
+  border-radius: 280px;
+  padding: 8px;
+  gap: 8px;
+  background-color: white;
+}
+.cart p {
+  margin-top: -1px;
+  margin-left: 19px;
+  color: #d6241f;
+}
+.cart h1 {
+  margin-top: -58px;
+  margin-left: 70px;
+  font-size: 45px;
+}
+.text h1 {
+  margin-left: 220px;
+  font-size: 60px;
+  margin-top: 10px;
+}
+.text p {
+  margin-left: 220px;
+  color: #5a5a5a;
+}
+.text button {
+  width: 141px;
+  height: 49px;
+  border-radius: 50px;
+  margin-left: 220px;
+  margin-top: 10px;
+  background-color: #d92520;
+  color: white;
+  border: none;
+}
+
+.contents {
+  width: 358px;
+  height: 399px;
+  margin-top: 300px;
+  margin-left: 233px;
+  border-radius: 10px;
+  opacity: 22%;
+  background-color: white;
+}
+.content-2 {
+  width: 70px;
+  height: 62px;
+  background-color: #db7126;
+  margin-left: 40px;
+  border-radius: 10px;
+  margin-top: -345px;
+}
+.content-2 img {
+  margin-left: 10px;
+  margin-top: 5px;
+}
+.content-3 h3 {
+  margin-left: 30px;
+}
+.content-3 p {
+  margin-left: 30px;
+}
+.content-3 h4 {
+  margin-left: 30px;
+  color: blue;
+}
+.content-3 img {
+  margin-left: 130px;
+  margin-top: -1264px;
+}
+.content-4 {
+  width: 358px;
+  height: 399px;
+  margin-top: -310px;
+  margin-left: 533px;
+  border-radius: 10px;
+  opacity: 22%;
+  background-color: rgb(162, 200, 178);
+}
+.content-4 img {
+  width: 358px;
+  height: 399px;
+  margin-top: -8px;
+  margin-left: 3px;
+}
+.container {
+  width: 358px;
+  height: 399px;
+  margin-top: -300px;
+  margin-left: 75%;
+  border-radius: 10px;
+  opacity: 22%;
+  background-color: white;
+}
+.cont img {
+  margin-top: -600px;
+  margin-left: 75%;
+}
+.aliqua-1 {
+  width: 70px;
+  height: 62px;
+  background-color: #93e3e3;
+  margin-left: 800px;
+  border-radius: 10px;
+  margin-top: -345px;
+}
+.aliqua-1 img {
+  margin-left: 15px;
+  margin-top: 15px;
+}
+.aliqua-2 h3 {
+  margin-left: 800px;
+}
+.aliqua-2 p {
+  margin-left: 800px;
+  color: #5a5a5a;
+}
+.aliqua-2 h4 {
+  margin-left: 800px;
+  color: blue;
+}
+.cont-1 {
+  width: 70px;
+  height: 62px;
+  background-color: #a4e28f;
+  margin-left: 76%;
+  border-radius: 10px;
+  margin-top: -359px;
+}
+.cont-1 img {
+  margin-top: 5px;
+  margin-left: 5px;
+}
+.cont-2 h3 {
+  margin-left: 76%;
+}
+.cont-2 p {
+  margin-left: 76%;
+  color: #5a5a5a;
+}
+.cont-2 h4 {
+  margin-left: 76%;
+  color: blue;
+}
+.container-1 {
+  width: 140px;
+  height: 21px;
+  margin-top: 300px;
+  margin-left: 232px;
+  border-radius: 171px;
+  padding: 8px;
+  gap: 10px;
+  background-color: #fff5f5;
+}
+.container-1 h4 {
+  margin-top: 5px;
+  margin-left: 10px;
+  color: #d1231e;
+}
+.container-2 h1 {
+  margin-left: 232px;
+}
+.container-2 p {
+  margin-left: 232px;
+  color: #5a5a5a;
+}
+.container-2 h4 {
+  margin-left: 232px;
+  color: #d1231e;
+}
+.container-2 del {
+}
+.container-2 button {
+  margin-left: 200px;
+  border-radius: 50px;
+  width: 128px;
+  height: 49px;
+  background-color: #d92520;
+  color: white;
+  border: none;
+}
+
+.container-3 img {
+  margin-left: 780px;
+  margin-top: -420px;
+}
+.card-1 {
+  margin-left: 400px;
+  width: 124px;
+  height: 124px;
+}
+.card-3 {
+  margin-left: 345px;
+  margin-top: -200px;
+  width: 464px;
+  height: 464px;
+}
+.card-4 {
+  margin-left: 280px;
+  margin-top: -540px;
+  width: 606px;
+}
+.card-5 img {
+  margin-top: -700px;
+  margin-left: 370px;
+}
+.card-6 {
+  width: 140px;
+  height: 21px;
+  border-radius: 171px;
+  background-color: #fff5f5;
+  margin-left: 60%;
+  margin-top: -500px;
+}
+.card-6 h4 {
+  margin-left: 10px;
+  color: #d1231e;
+}
+.card-7 h1 {
+  margin-left: 60%;
+}
+.card-7 p {
+  margin-left: 60%;
+  color: #5a5a5a;
+}
+.charset {
+  width: 100px;
+  height: 54px;
+  border-radius: 15px;
+  background-color: #fbf4f4;
+  margin-left: 60%;
+}
+.charset-1 h5 {
+  margin-left: 62%;
+  margin-top: -40px;
+  color: #d1231e;
+}
+.charset-1 p {
+  margin-left: 62%;
+  margin-top: -20px;
+  color: #5a5a5a;
+}
+.charset-2 {
+  width: 100px;
+  height: 54px;
+  border-radius: 15px;
+  background-color: #fbf4f4;
+  margin-left: 68%;
+  margin-top: -65px;
+}
+.charset-3 h5 {
+  margin-left: 70%;
+  margin-top: -40px;
+  color: #d1231e;
+}
+.charset-3 p {
+  margin-left: 70%;
+  margin-top: -20px;
+  color: #5a5a5a;
+}
+.charset-4 {
+  width: 100px;
+  height: 54px;
+  border-radius: 15px;
+  background-color: #fbf4f4;
+  margin-left: 77%;
+  margin-top: -65px;
+}
+.charset-5 h5 {
+  margin-left: 79%;
+  margin-top: -40px;
+  color: #d1231e;
+}
+.charset-5 p {
+  margin-top: -20px;
+  color: #5a5a5a;
+  margin-left: 79%;
+}
+.charset-5 button {
+  width: 155px;
+  height: 49px;
+  border-radius: 50px;
+  margin-left: 60%;
+  margin-top: 20px;
+  color: #d1231e;
+  border: none;
+}
+.controls {
+  width: 1, 600px;
+  height: 574px;
+  margin-top: 350px;
+  background-color: #f5f5f5;
+}
+.control {
+  width: 100px;
+  height: 31px;
+  border-radius: 80px;
+  background-color: #fff5f5;
+  margin-left: 200px;
+  margin-top: -25%;
+}
+.control h4 {
+  margin-left: 15px;
+  margin-top: -15px;
+  color: #d1231e;
+}
+.control-1 h1 {
+  margin-left: 200px;
+}
+.control-1 h4 {
+  margin-left: 200px;
+}
+.control-1 p {
+  margin-left: 200px;
+  color: #5a5a5a;
+}
+.control-1 button {
+  width: 128px;
+  height: 49px;
+  border-radius: 50px;
+  margin-left: 200px;
+  background-color: #d1231e;
+  color: white;
+  border: none;
+}
+.control-2 button {
+  width: 153px;
+  height: 49px;
+  border-radius: 50px;
+  margin-left: 360px;
+  margin-top: -90px;
+  color: #d1231e;
+  border: none;
+    position: relative;
+  top: -30px;
+}
+.control-3 img {
+  margin-top: -650px;
+  margin-left: 750px;
+}
+section h4 {
+  margin-left: 980px;
+  margin-top: -500px;
+  color: #d1231e;
+  font-size: 24px;
+}
+section h6 {
+  margin-left: 1040px;
+  margin-top: -10px;
+  color: #898787;
+}
+section p {
+  margin-left: 950px;
+  font-size: 20px;
+}
+section img {
+  margin-left: 850px;
+  margin-top: -400px;
+}
+.letters {
+  width: 813px;
+  height: 403px;
+  border-radius: 20px;
+  background-color: #d4cacb;
+  margin-top: 400px;
+  margin-left: 400px;
+}
+.letters-1 {
+  width: 895px;
+  height: 403px;
+  border-radius: 20px;
+  background-color: #d4cacb;
+  margin-left: 350px;
+  margin-top: -370px;
+}
+.letters-3 img {
+  margin-left: 340px;
+  margin-top: -370px;
+}
+.letters-2 img {
+  margin-left: 335px;
+  position: relative;
+  top: -410px;
+  z-index: 100px;
+}
+.letters-4 {
+  width: 146px;
+  height: 28px;
+  border-radius: 4px;
+  background-color: white;
+  position: relative;
+  margin-top: -750px;
+  margin-left: 700px;
+  z-index: 101px;
+}
+.letters-4 h5 {
+  margin-left: 15px;
+  margin-top: -15px;
+  color: #d1231e;
+}
+.letters-5 h1 {
+  position: relative;
+  margin-left: 500px;
+  color: white;
+}
+.letters-5 p {
+  position: relative;
+  margin-left: 500px;
+  color: #5a5a5a;
+}
+.letters-5 button {
+  width: 146px;
+  height: 49px;
+  border-radius: 50px;
+  background-color: #d1231e;
+  color: white;
+  position: relative;
+  margin-left: 600px;
+  margin-top: 30px;
+  border: none;
+}
+.letters-6 button {
+  width: 146px;
+  height: 49px;
+  border-radius: 50px;
+  position: relative;
+  margin-left: 800px;
+  position: relative;
+  top: -50px;
+  background-color: #5a5a5a;
+  border: none;
+
+}
+.letters-7 {
+  width: 1, 600px;
+  height: 450px;
+  background-color: #191919;
+  margin-top: 300px;
+}
+.letters-7 h1 {
+  color: white;
+  margin-left: 200px;
+  font-size: 50px;
+}
+.letters-7 p{
+ margin-left: 200px;
+ color: #5a5a5a;
+ margin-top: -10px;
+}
+.letters-7 h2{
+   margin-left: 600px;
+   margin-top: -150px;
+   color: white;
+}
+.letters-7 h5{
+   margin-left: 600px;
+   color: #5a5a5a;
+}
+.letters-7 h3{
+  margin-left: 850px;
+  color: white;
+  margin-top: -240px;
+}
+.letters-7 h4{
+   margin-left: 65%;
+   color: white;
+   margin-top: -40px;
+   font-size: 20px;
+}
+.letters-7 img{
+   margin-left: 850px;
+   margin-top: 10px;
+}
+.letters-7 button{
+  Width: 261px;
+  height: 45px;
+ margin-left: 65%;
+ border: none;
+}
